@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   environment {
-    REPO_URL = 'https://github.com/Gollajahnavi78-gj/devops-project.git'
+    REPO_URL = 'https://github.com/rajivpandey770/Devops-Assignment-Sep'
     IMAGE    = 'demo-app'
     TAG      = "build-${env.BUILD_NUMBER}"
   }

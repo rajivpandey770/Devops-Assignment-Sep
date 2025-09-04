@@ -1,12 +1,12 @@
-Blue-Green Deployment Project 🚀
+Blue-Green Deployment Project 
 
 This project demonstrates a Blue-Green Deployment strategy using Jenkins, GitHub, Docker, NGINX, and AWS for zero-downtime application releases.
 
-🔹 What is Blue-Green Deployment?
+- What is Blue-Green Deployment?
 
 Blue-Green Deployment is a technique that reduces downtime and risk by running two identical production environments (Blue & Green). At any time, only one environment is live. Updates are deployed to the inactive environment and then traffic is switched seamlessly.
 
-🔹 Project Workflow
+-- Project Workflow
 
 Code is managed in Git/GitHub.
 
@@ -26,7 +26,7 @@ Containerization with Docker ensures consistency across environments.
 
 Terraform can be used for infrastructure provisioning.
 
-🔹 Features
+-- Features
 
 Zero downtime deployments
 
@@ -38,7 +38,7 @@ Load balancing with NGINX
 
 Fully automated infrastructure setup
 
-🔹 Repository Structure
+-- Repository Structure
 .
 ├── Jenkinsfile           # CI/CD pipeline definition
 ├── Dockerfile            # Docker image build instructions
@@ -46,7 +46,7 @@ Fully automated infrastructure setup
 ├── scripts/              # Helper shell scripts
 └── docs/                 # Project documentation
 
-🔹 Prerequisites
+-- Prerequisites
 
 Git & GitHub account
 
@@ -60,7 +60,7 @@ NGINX installed
 
 Terraform (optional, for infra automation)
 
-🔹 How to Run
+-- How to Run
 
 Fork this repo → Blue-Green Deployment Repo
 
@@ -78,10 +78,6 @@ http://<EC2-IP>:3000 → Blue
 http://<EC2-IP>:3001 → Green
 
 
-🔹 Author
+LinkedIn: https://www.linkedin.com/in/rajiv-pandey-7983a6a8/
 
-👤 Jahnavi Yadav
 
-LinkedIn: www.linkedin.com/in/jahnavi-golla987
-
-Feel free to reach out if you get stuck!
